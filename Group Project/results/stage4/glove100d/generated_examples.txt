@@ -1,0 +1,39 @@
+RNN
+Prompt: what did the
+Generated: what did the skeleton go to the evidence? for the chicken? a * * decaf * * alon
+Best matching training continuation: P=0.2941, R=0.3333, F1=0.3125, exact=False
+
+Prompt: why did the
+Generated: why did the fall break off........ engage in rudder nonsense.
+Best matching training continuation: P=0.5625, R=0.2812, F1=0.3750, exact=False
+
+Prompt: what do you
+Generated: what do you kill you? you find a long joke? i ' m working on my joke
+Best matching training continuation: P=0.3125, R=0.3125, F1=0.3125, exact=False
+
+LSTM
+Prompt: what did the
+Generated: what did the french butter say when he gets dhaka
+Best matching training continuation: P=0.4286, R=0.2500, F1=0.3158, exact=False
+
+Prompt: why did the
+Generated: why did the french call artificial cross the road? to get to the center of attention.
+Best matching training continuation: P=0.6000, R=0.7500, F1=0.6667, exact=False
+
+Prompt: what do you
+Generated: what do you say to the hot dogs?
+Best matching training continuation: P=0.6667, R=0.3333, F1=0.4444, exact=False
+
+GRU
+Prompt: what did the
+Generated: what did the indian bear cow stop eating drive pigs sioux shooting eating shooting mass shooting mass sioux toenails middle eating toenails middle holes mass shooting eating toenails middle mail sioux shooting eating shooting books toenails middle eating toenails mass shooting toenails sioux
+Best matching training continuation: P=0.0250, R=0.0769, F1=0.0377, exact=False
+
+Prompt: why did the
+Generated: why did the nordic electrician polar mayor guests shooting model guests shooting pigs sioux mail sioux marine hippie shooting french guests books hippie roller mayor toenails middle saus shooting model shooting saus electrician expert toenails baby shooting pigs career pigs career shooting pigs
+Best matching training continuation: P=0.0250, R=0.0909, F1=0.0392, exact=False
+
+Prompt: what do you
+Generated: what do you eye waaaa drive crazy mail shooting eating toenails middle eating toenails middle shooting mass sioux toenails waaaa toenails middle eating toenails sioux 15 shooting saiyans saiyans toenails overpriced gossip shooting toenails crazy toenails middle model chillies middle shooting gossip chillies
+Best matching training continuation: P=0.0250, R=0.1250, F1=0.0417, exact=False
+

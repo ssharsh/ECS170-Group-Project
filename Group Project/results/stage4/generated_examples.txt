@@ -1,0 +1,39 @@
+RNN
+Prompt: what did the
+Generated: what did the wall ask mexican butter on? steer clear
+Best matching training continuation: P=0.2500, R=0.2222, F1=0.2353, exact=False
+
+Prompt: why did the
+Generated: why did the chicken cross the road half? because she was klaustrophobic!
+Best matching training continuation: P=0.7273, R=0.6667, F1=0.6957, exact=False
+
+Prompt: what do you
+Generated: what do you cal a bear with extreme mood swings? a bi - polar bear.
+Best matching training continuation: P=1.0000, R=1.0000, F1=1.0000, exact=True
+
+LSTM
+Prompt: what did the
+Generated: what did the green go to the dentist? the koalafications.
+Best matching training continuation: P=0.4444, R=0.4444, F1=0.4444, exact=False
+
+Prompt: why did the
+Generated: why did the chicken cross the road? to get to the other slide.
+Best matching training continuation: P=0.9167, R=0.9167, F1=0.9167, exact=False
+
+Prompt: what do you
+Generated: what do you think it a shower right? a broad abroad on a board aboard...
+Best matching training continuation: P=0.6250, R=0.4000, F1=0.4878, exact=False
+
+GRU
+Prompt: what did the
+Generated: what did the raisin dino indian front front clerk hamstring office professional loneliest band band follicle loneliest follicle worst germany mumble roundest professional ion pillsbury pillsbury pillsbury magic simpsons pillsbury magic ball petri professional racquetball petri lucifer kicked lid professional ion professional bottom
+Best matching training continuation: P=0.0250, R=0.0769, F1=0.0377, exact=False
+
+Prompt: why did the
+Generated: why did the lack wheat shirt nordic pillsbury shirt grain windsor nordic nordic shirt school 60 shirt nordic shirt craziness word loneliest craziness roman craziness major worst ride craziness fedora bucks nordic craziness craziness major sweet slowly shirt premium nordic nordic craziness roman
+Best matching training continuation: P=0.0250, R=0.0667, F1=0.0364, exact=False
+
+Prompt: what do you
+Generated: what do you get s fitness orbits save stingy farmers save lid sweet clerk professional 15 airport follicle mumble hop professional crew mumble leaving orbits loneliest hop worst mumble racquetball mumble racquetball friendliest such z th house nigeria 20 turned mumble racquetball romeo
+Best matching training continuation: P=0.0500, R=0.1818, F1=0.0784, exact=False
+

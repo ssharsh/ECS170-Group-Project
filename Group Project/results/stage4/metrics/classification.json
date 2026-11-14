@@ -1,0 +1,53 @@
+{
+  "dataset": "IMDb movie review sentiment",
+  "train_examples": 25000,
+  "test_examples": 25000,
+  "class_counts": {
+    "train": {
+      "negative": 12500,
+      "positive": 12500
+    },
+    "test": {
+      "negative": 12500,
+      "positive": 12500
+    }
+  },
+  "vocabulary_size": 30000,
+  "max_sequence_length": 400,
+  "seed": 42,
+  "results": [
+    {
+      "model": "RNN",
+      "epochs": 4,
+      "accuracy": 0.62572,
+      "precision_weighted": 0.6258469415078664,
+      "recall_weighted": 0.62572,
+      "f1_weighted": 0.6256255923583777,
+      "precision_macro": 0.6258469415078664,
+      "recall_macro": 0.62572,
+      "f1_macro": 0.6256255923583776
+    },
+    {
+      "model": "LSTM",
+      "epochs": 4,
+      "accuracy": 0.7614,
+      "precision_weighted": 0.7671958516693881,
+      "recall_weighted": 0.7614,
+      "f1_weighted": 0.7600990532468601,
+      "precision_macro": 0.767195851669388,
+      "recall_macro": 0.7614000000000001,
+      "f1_macro": 0.7600990532468601
+    },
+    {
+      "model": "GRU",
+      "epochs": 4,
+      "accuracy": 0.76752,
+      "precision_weighted": 0.7728931856116819,
+      "recall_weighted": 0.76752,
+      "f1_weighted": 0.7663699735770069,
+      "precision_macro": 0.772893185611682,
+      "recall_macro": 0.76752,
+      "f1_macro": 0.7663699735770069
+    }
+  ]
+}

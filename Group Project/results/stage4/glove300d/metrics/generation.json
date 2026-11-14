@@ -1,0 +1,140 @@
+{
+  "dataset": "instructor-provided joke generation corpus",
+  "training_examples": 1622,
+  "vocabulary_size": 4694,
+  "seed": 42,
+  "evaluation": "For each three-word prompt, compare generated continuation to all training jokes with that exact token prefix; report the best token-overlap scores, averaged over prompts.",
+  "results": [
+    {
+      "model": "RNN",
+      "epochs": 80,
+      "continuation_precision": 0.6333333333333333,
+      "continuation_recall": 0.6416666666666667,
+      "continuation_f1": 0.5777777777777778,
+      "exact_continuation_matches": 1,
+      "evaluated_prompts": 3
+    },
+    {
+      "model": "LSTM",
+      "epochs": 80,
+      "continuation_precision": 0.49523809523809526,
+      "continuation_recall": 0.3791035353535353,
+      "continuation_f1": 0.41934492298234227,
+      "exact_continuation_matches": 0,
+      "evaluated_prompts": 3
+    },
+    {
+      "model": "GRU",
+      "epochs": 80,
+      "continuation_precision": 0.025000000000000005,
+      "continuation_recall": 0.09114959114959115,
+      "continuation_f1": 0.03902301661405303,
+      "exact_continuation_matches": 0,
+      "evaluated_prompts": 3
+    }
+  ],
+  "examples": {
+    "RNN": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the horse say when he went to a zoo and told me she was leaving me because i keep pretending to be a transformer... i ' m exhausted. what did the muffler say back? ^ mmmmbfmbm",
+        "matching_training_references": 87,
+        "continuation_precision": 0.4,
+        "continuation_recall": 0.8,
+        "continuation_f1": 0.5333333333333333,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the seaweed.",
+        "matching_training_references": 95,
+        "continuation_precision": 0.5,
+        "continuation_recall": 0.125,
+        "continuation_f1": 0.2,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you call a person who farts in private? a private tutor",
+        "matching_training_references": 192,
+        "continuation_precision": 1.0,
+        "continuation_recall": 1.0,
+        "continuation_f1": 1.0,
+        "exact_continuation_match": true
+      }
+    ],
+    "LSTM": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the bee go to the other math? \"",
+        "matching_training_references": 87,
+        "continuation_precision": 0.625,
+        "continuation_recall": 0.3333333333333333,
+        "continuation_f1": 0.43478260869565216,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the chicken cross the road? to get to the moron ' s office... i am not even amateur gay. but i was appalled by the amount of sects and violins!",
+        "matching_training_references": 95,
+        "continuation_precision": 0.4857142857142857,
+        "continuation_recall": 0.53125,
+        "continuation_f1": 0.5074626865671641,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you make a tissue dance? it gets dhaka",
+        "matching_training_references": 192,
+        "continuation_precision": 0.375,
+        "continuation_recall": 0.2727272727272727,
+        "continuation_f1": 0.3157894736842105,
+        "exact_continuation_match": false
+      }
+    ],
+    "GRU": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the dino hun hun hun ramsays poultrygeist quick winter boot racquetball boot boot racquetball boot feature youtu poultrygeist racquetball boot racquetball impasta expert boot expert boot boot alpaca winter tennish roller roamin giraffe mistletoe feature feature feature laffy feature youtu matter",
+        "matching_training_references": 87,
+        "continuation_precision": 0.025,
+        "continuation_recall": 0.09090909090909091,
+        "continuation_f1": 0.03921568627450981,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the dino roverdose be hun dino dino feature orbyte stasis irish plum tips rubber rubber rubber rubber rubber rubber orbyte hopeless tennish ramsays dino poultrygeist poultrygeist dino roverdose dino poultrygeist roamin giraffe spoon scanthesku rqegai6d mm alpaca path opposite goldfish paths",
+        "matching_training_references": 95,
+        "continuation_precision": 0.025,
+        "continuation_recall": 0.07142857142857142,
+        "continuation_f1": 0.03703703703703704,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you paths cow shell fodder hopeless path drizzle beet roverdose skip mars tennish geomeforest spelling poultrygeist roamin orbyte vegitaryan goldfish paths goldfish shirt poultrygeist gig feature feature feature goldfish goldfish roberto feature youtu feature com baby poultrygeist goldfish plum tips hopeless",
+        "matching_training_references": 192,
+        "continuation_precision": 0.025,
+        "continuation_recall": 0.1111111111111111,
+        "continuation_f1": 0.04081632653061225,
+        "exact_continuation_match": false
+      }
+    ]
+  },
+  "pretrained_embeddings": {
+    "source": "glove.2024.wikigiga.300d.zip",
+    "dimensions": 300,
+    "trainable": true,
+    "coverage": {
+      "vocabulary_words": 4690,
+      "matched_words": 4493,
+      "coverage": 0.9579957356076759
+    },
+    "cleaning": {
+      "matched_vectors": 30587,
+      "malformed_rows": 3533,
+      "duplicate_tokens": 0
+    }
+  }
+}

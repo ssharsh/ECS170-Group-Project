@@ -1,0 +1,140 @@
+{
+  "dataset": "instructor-provided joke generation corpus",
+  "training_examples": 1622,
+  "vocabulary_size": 4694,
+  "seed": 42,
+  "evaluation": "For each three-word prompt, compare generated continuation to all training jokes with that exact token prefix; report the best token-overlap scores, averaged over prompts.",
+  "results": [
+    {
+      "model": "RNN",
+      "epochs": 80,
+      "continuation_precision": 0.5952380952380952,
+      "continuation_recall": 0.5476190476190476,
+      "continuation_f1": 0.5674603174603173,
+      "exact_continuation_matches": 1,
+      "evaluated_prompts": 3
+    },
+    {
+      "model": "LSTM",
+      "epochs": 80,
+      "continuation_precision": 0.5707070707070706,
+      "continuation_recall": 0.5499999999999999,
+      "continuation_f1": 0.5546398046398046,
+      "exact_continuation_matches": 0,
+      "evaluated_prompts": 3
+    },
+    {
+      "model": "GRU",
+      "epochs": 80,
+      "continuation_precision": 0.025000000000000005,
+      "continuation_recall": 0.09706959706959706,
+      "continuation_f1": 0.039108692527667514,
+      "exact_continuation_matches": 0,
+      "evaluated_prompts": 3
+    }
+  ],
+  "examples": {
+    "RNN": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the fish say when it hit the concrete wall? dam",
+        "matching_training_references": 87,
+        "continuation_precision": 1.0,
+        "continuation_recall": 1.0,
+        "continuation_f1": 1.0,
+        "exact_continuation_match": true
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the chicken say when it hit the wall? dam.",
+        "matching_training_references": 95,
+        "continuation_precision": 0.5,
+        "continuation_recall": 0.35714285714285715,
+        "continuation_f1": 0.41666666666666663,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you do before criticizing pac - man? waka waka waka mile in his shoes",
+        "matching_training_references": 192,
+        "continuation_precision": 0.2857142857142857,
+        "continuation_recall": 0.2857142857142857,
+        "continuation_f1": 0.2857142857142857,
+        "exact_continuation_match": false
+      }
+    ],
+    "LSTM": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the french use of the mathematician who call her white? hollywood.",
+        "matching_training_references": 87,
+        "continuation_precision": 0.25,
+        "continuation_recall": 0.3333333333333333,
+        "continuation_f1": 0.28571428571428575,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the skeleton cross the road? to get to the other side.",
+        "matching_training_references": 95,
+        "continuation_precision": 0.9166666666666666,
+        "continuation_recall": 0.9166666666666666,
+        "continuation_f1": 0.9166666666666666,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you make a monastery from an elephant? a finnish line.",
+        "matching_training_references": 192,
+        "continuation_precision": 0.5454545454545454,
+        "continuation_recall": 0.4,
+        "continuation_f1": 0.4615384615384615,
+        "exact_continuation_match": false
+      }
+    ],
+    "GRU": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the battle novelist battle serve battle novelist battle eating battle eating battle eating gramma battle serve battle serve battle battle battle eating eating battle eating battle battle musician create battle eating battle battle battle battle eating battle novelist create create monastery",
+        "matching_training_references": 87,
+        "continuation_precision": 0.025,
+        "continuation_recall": 0.07692307692307693,
+        "continuation_f1": 0.03773584905660378,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the bear battle musician battle musician battle holes create create create battle holes hole create create create create create create create battle holes die battle pirate mayor die battle musician create unwritten holes marine planet musician mummy battle musician battle battle",
+        "matching_training_references": 95,
+        "continuation_precision": 0.025,
+        "continuation_recall": 0.07142857142857142,
+        "continuation_f1": 0.03703703703703704,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you dentist create sheep unwritten cry battle battle battle battle battle battle battle battle battle eating create pigment cry battle battle battle z battle musician battle battle battle serve battle battle battle musician battle battle battle novelist mexican planet battle novelist",
+        "matching_training_references": 192,
+        "continuation_precision": 0.025,
+        "continuation_recall": 0.14285714285714285,
+        "continuation_f1": 0.0425531914893617,
+        "exact_continuation_match": false
+      }
+    ]
+  },
+  "pretrained_embeddings": {
+    "source": "glove.2024.wikigiga.50d.zip",
+    "dimensions": 50,
+    "trainable": true,
+    "coverage": {
+      "vocabulary_words": 4690,
+      "matched_words": 4493,
+      "coverage": 0.9579957356076759
+    },
+    "cleaning": {
+      "matched_vectors": 30587,
+      "malformed_rows": 3533,
+      "duplicate_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "dataset": "instructor-provided joke generation corpus",
+  "training_examples": 1622,
+  "vocabulary_size": 4694,
+  "seed": 42,
+  "evaluation": "For each three-word prompt, compare generated continuation to all training jokes with that exact token prefix; report the best token-overlap scores, averaged over prompts.",
+  "results": [
+    {
+      "model": "RNN",
+      "epochs": 80,
+      "continuation_precision": 0.325,
+      "continuation_recall": 0.43371212121212127,
+      "continuation_f1": 0.3638176638176638,
+      "exact_continuation_matches": 0,
+      "evaluated_prompts": 3
+    },
+    {
+      "model": "LSTM",
+      "epochs": 80,
+      "continuation_precision": 0.4132996632996633,
+      "continuation_recall": 0.32804232804232797,
+      "continuation_f1": 0.3654154995331466,
+      "exact_continuation_matches": 0,
+      "evaluated_prompts": 3
+    },
+    {
+      "model": "GRU",
+      "epochs": 80,
+      "continuation_precision": 0.1219298245614035,
+      "continuation_recall": 0.20222222222222222,
+      "continuation_f1": 0.15140988044213852,
+      "exact_continuation_matches": 0,
+      "evaluated_prompts": 3
+    }
+  ],
+  "examples": {
+    "RNN": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the girl quit on an clock? i ' m exhausted. how did the seaweed find a job? in a million in... my girlfriend will it fall.",
+        "matching_training_references": 87,
+        "continuation_precision": 0.375,
+        "continuation_recall": 0.36363636363636365,
+        "continuation_f1": 0.3692307692307692,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the chicken cross the road half? with the letter and the bartender says \"what ' s the best clean joke. what did you get hit when you ' re more big enough for torture * * ton *",
+        "matching_training_references": 95,
+        "continuation_precision": 0.35,
+        "continuation_recall": 0.4375,
+        "continuation_f1": 0.38888888888888884,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you do to eat for breakfast? because he wanted to lay it on the line.",
+        "matching_training_references": 192,
+        "continuation_precision": 0.25,
+        "continuation_recall": 0.5,
+        "continuation_f1": 0.3333333333333333,
+        "exact_continuation_match": false
+      }
+    ],
+    "LSTM": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the turkey say to the judge? he was a patriot blaze",
+        "matching_training_references": 87,
+        "continuation_precision": 0.5454545454545454,
+        "continuation_recall": 0.42857142857142855,
+        "continuation_f1": 0.4799999999999999,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the french butter say when it got clucky.",
+        "matching_training_references": 95,
+        "continuation_precision": 0.25,
+        "continuation_recall": 0.2222222222222222,
+        "continuation_f1": 0.23529411764705882,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you say to the number eight? nice belt.",
+        "matching_training_references": 192,
+        "continuation_precision": 0.4444444444444444,
+        "continuation_recall": 0.3333333333333333,
+        "continuation_f1": 0.380952380952381,
+        "exact_continuation_match": false
+      }
+    ],
+    "GRU": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the french calendar always scam forth saiyans saiyans chillies bottom puffin lab electrician vader distance flag minored shooting shooting shooting shooting washing model tips lab shooting shooting libyans racquetball forth shooting shooting libyans mayor shooting washing teletubbie lab shooting racquetball chillies",
+        "matching_training_references": 87,
+        "continuation_precision": 0.025,
+        "continuation_recall": 0.04,
+        "continuation_f1": 0.030769230769230767,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the libyans racquetball watch racquetball puffin lab bottom bottom bottom bottom bottom mayor opposite bottom bottom bottom wurst wurst lacs bottom quick wurst mayor bottom bottom atric lab bottom wurst wurst clauset wurst lab bottom wurst tragic tragic racquetball bottom bottom",
+        "matching_training_references": 95,
+        "continuation_precision": 0.025,
+        "continuation_recall": 0.06666666666666667,
+        "continuation_f1": 0.03636363636363636,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you knew order at an elephant with a fish? ' d think up that way with a cowculator.",
+        "matching_training_references": 192,
+        "continuation_precision": 0.3157894736842105,
+        "continuation_recall": 0.5,
+        "continuation_f1": 0.3870967741935484,
+        "exact_continuation_match": false
+      }
+    ]
+  },
+  "pretrained_embeddings": {
+    "source": "glove.2024.wikigiga.200d.zip",
+    "dimensions": 200,
+    "trainable": true,
+    "coverage": {
+      "vocabulary_words": 4690,
+      "matched_words": 4493,
+      "coverage": 0.9579957356076759
+    },
+    "cleaning": {
+      "matched_vectors": 30587,
+      "malformed_rows": 3533,
+      "duplicate_tokens": 0
+    }
+  }
+}

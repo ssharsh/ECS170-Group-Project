@@ -141,3 +141,45 @@ For the supplied files in this repository's sibling `project stage 3/`
 directory, pass that directory as `--data-dir`. Training outputs are generated
 under `results/cnn/`; use the metrics CSVs and loss plots to fill in
 `REPORT_TEMPLATE_CNN.md`.
+
+## Stage 4: Text classification and generation
+
+The Stage 4 training script uses the instructor's IMDb review ZIP directly
+(no extraction is required) and the jokes CSV included in that ZIP. For example:
+
+```bash
+python scripts/train_text.py \
+  --classification-source /path/to/stage_4_data.zip \
+  --generation-source /path/to/stage_4_data.zip
+```
+
+The script trains bidirectional RNN, LSTM, and GRU sentiment classifiers and
+word-level RNN, LSTM, and GRU joke generators. By default, classifiers train
+for 4 epochs and generators for 80 epochs. Outputs include held-out
+classification metrics, token-overlap generation scores, learning curves,
+generated examples, and model weights under `results/stage4/`. See
+`REPORT_TEMPLATE_STAGE4.md` for the report-ready results and methodology.
+
+To clean and use a pretrained GloVe archive, pass it with `--embedding-source`.
+The script streams the compressed archive without extracting the full
+multi-gigabyte text file, keeps finite vectors of the requested width for
+tokens in the two training vocabularies, and writes the filtered vectors and
+coverage/cleaning statistics alongside the results. Pretrained rows are
+fine-tuned during training; words without a vector keep their random
+initialization. For the 50d archive (set `--embedding-dim` to match the
+selected archive):
+
+```bash
+python scripts/train_text.py \
+  --classification-source /path/to/stage_4_data.zip \
+  --generation-source /path/to/stage_4_data.zip \
+  --embedding-source /path/to/glove.2024.wikigiga.50d.zip \
+  --embedding-dim 50 \
+  --output-dir results/stage4/glove50d
+```
+
+Keeping this run in a separate output directory preserves the random-
+initialization baseline for comparison.
+
+The same procedure was used for the 100d, 200d, and 300d archives, writing
+each experiment to its own `results/stage4/glove<dimension>d/` directory.

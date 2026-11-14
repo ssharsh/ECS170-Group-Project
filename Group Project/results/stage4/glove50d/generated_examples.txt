@@ -1,0 +1,39 @@
+RNN
+Prompt: what did the
+Generated: what did the fish say when it hit the concrete wall? dam
+Best matching training continuation: P=1.0000, R=1.0000, F1=1.0000, exact=True
+
+Prompt: why did the
+Generated: why did the chicken say when it hit the wall? dam.
+Best matching training continuation: P=0.5000, R=0.3571, F1=0.4167, exact=False
+
+Prompt: what do you
+Generated: what do you do before criticizing pac - man? waka waka waka mile in his shoes
+Best matching training continuation: P=0.2857, R=0.2857, F1=0.2857, exact=False
+
+LSTM
+Prompt: what did the
+Generated: what did the french use of the mathematician who call her white? hollywood.
+Best matching training continuation: P=0.2500, R=0.3333, F1=0.2857, exact=False
+
+Prompt: why did the
+Generated: why did the skeleton cross the road? to get to the other side.
+Best matching training continuation: P=0.9167, R=0.9167, F1=0.9167, exact=False
+
+Prompt: what do you
+Generated: what do you make a monastery from an elephant? a finnish line.
+Best matching training continuation: P=0.5455, R=0.4000, F1=0.4615, exact=False
+
+GRU
+Prompt: what did the
+Generated: what did the battle novelist battle serve battle novelist battle eating battle eating battle eating gramma battle serve battle serve battle battle battle eating eating battle eating battle battle musician create battle eating battle battle battle battle eating battle novelist create create monastery
+Best matching training continuation: P=0.0250, R=0.0769, F1=0.0377, exact=False
+
+Prompt: why did the
+Generated: why did the bear battle musician battle musician battle holes create create create battle holes hole create create create create create create create battle holes die battle pirate mayor die battle musician create unwritten holes marine planet musician mummy battle musician battle battle
+Best matching training continuation: P=0.0250, R=0.0714, F1=0.0370, exact=False
+
+Prompt: what do you
+Generated: what do you dentist create sheep unwritten cry battle battle battle battle battle battle battle battle battle eating create pigment cry battle battle battle z battle musician battle battle battle serve battle battle battle musician battle battle battle novelist mexican planet battle novelist
+Best matching training continuation: P=0.0250, R=0.1429, F1=0.0426, exact=False
+

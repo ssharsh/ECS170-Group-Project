@@ -1,0 +1,68 @@
+{
+  "dataset": "IMDb movie review sentiment",
+  "train_examples": 25000,
+  "test_examples": 25000,
+  "class_counts": {
+    "train": {
+      "negative": 12500,
+      "positive": 12500
+    },
+    "test": {
+      "negative": 12500,
+      "positive": 12500
+    }
+  },
+  "vocabulary_size": 30000,
+  "max_sequence_length": 400,
+  "seed": 42,
+  "results": [
+    {
+      "model": "RNN",
+      "epochs": 4,
+      "accuracy": 0.69416,
+      "precision_weighted": 0.7685211768080975,
+      "recall_weighted": 0.69416,
+      "f1_weighted": 0.6714110883030467,
+      "precision_macro": 0.7685211768080975,
+      "recall_macro": 0.69416,
+      "f1_macro": 0.6714110883030467
+    },
+    {
+      "model": "LSTM",
+      "epochs": 4,
+      "accuracy": 0.86524,
+      "precision_weighted": 0.8652864784670619,
+      "recall_weighted": 0.86524,
+      "f1_weighted": 0.8652357132019427,
+      "precision_macro": 0.8652864784670617,
+      "recall_macro": 0.86524,
+      "f1_macro": 0.8652357132019427
+    },
+    {
+      "model": "GRU",
+      "epochs": 4,
+      "accuracy": 0.89352,
+      "precision_weighted": 0.8935386279148291,
+      "recall_weighted": 0.89352,
+      "f1_weighted": 0.8935187399433608,
+      "precision_macro": 0.8935386279148292,
+      "recall_macro": 0.89352,
+      "f1_macro": 0.893518739943361
+    }
+  ],
+  "pretrained_embeddings": {
+    "source": "glove.2024.wikigiga.50d.zip",
+    "dimensions": 50,
+    "trainable": true,
+    "coverage": {
+      "vocabulary_words": 29998,
+      "matched_words": 29795,
+      "coverage": 0.9932328821921461
+    },
+    "cleaning": {
+      "matched_vectors": 30587,
+      "malformed_rows": 3533,
+      "duplicate_tokens": 0
+    }
+  }
+}

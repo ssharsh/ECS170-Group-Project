@@ -1,0 +1,93 @@
+{
+  "dataset": "mnist",
+  "train_examples": 5000,
+  "source_train_examples": 60000,
+  "test_examples": 10000,
+  "classes": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "results": [
+    {
+      "experiment": "baseline",
+      "convolution_channels": [
+        32,
+        64
+      ],
+      "kernel_size": 3,
+      "stride": 1,
+      "padding": 1,
+      "pooling": "2x2 max pooling after each convolution; adaptive average pooling to 1x1",
+      "hidden_size": 128,
+      "optimizer": "Adam",
+      "learning_rate": 0.001,
+      "loss": "cross-entropy",
+      "epochs": 3,
+      "augmentation": "none",
+      "accuracy": 0.3605,
+      "precision_weighted": 0.35730948551814434,
+      "recall_weighted": 0.3605,
+      "f1_weighted": 0.32055533884268467,
+      "precision_macro": 0.35399993569510935,
+      "recall_macro": 0.3503875782425664,
+      "f1_macro": 0.312724065104116
+    },
+    {
+      "experiment": "deeper_adamw",
+      "convolution_channels": [
+        32,
+        64,
+        128
+      ],
+      "kernel_size": 3,
+      "stride": 1,
+      "padding": 1,
+      "pooling": "2x2 max pooling after each convolution; adaptive average pooling to 1x1",
+      "hidden_size": 256,
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "loss": "cross-entropy",
+      "epochs": 3,
+      "augmentation": "none",
+      "accuracy": 0.8926,
+      "precision_weighted": 0.8963921009517227,
+      "recall_weighted": 0.8926,
+      "f1_weighted": 0.8919610512412206,
+      "precision_macro": 0.8954625425725657,
+      "recall_macro": 0.8909967581559283,
+      "f1_macro": 0.8906532621519814
+    },
+    {
+      "experiment": "wide_kernel_weighted",
+      "convolution_channels": [
+        32,
+        64
+      ],
+      "kernel_size": 5,
+      "stride": 1,
+      "padding": 2,
+      "pooling": "2x2 max pooling after each convolution; adaptive average pooling to 1x1",
+      "hidden_size": 128,
+      "optimizer": "AdamW",
+      "learning_rate": 0.0005,
+      "loss": "weighted cross-entropy",
+      "epochs": 3,
+      "augmentation": "none",
+      "accuracy": 0.4326,
+      "precision_weighted": 0.3614876452633645,
+      "recall_weighted": 0.4326,
+      "f1_weighted": 0.3818667272736251,
+      "precision_macro": 0.35592831802919783,
+      "recall_macro": 0.42220732190895677,
+      "f1_macro": 0.3741111373048341
+    }
+  ]
+}

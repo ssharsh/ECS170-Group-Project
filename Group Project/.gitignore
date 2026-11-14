@@ -1,0 +1,4 @@
+stage_3_data/CIFAR
+stage_3_data/MNIST
+glove_200d_cleaned.txt
+glove_300d_cleaned.txt

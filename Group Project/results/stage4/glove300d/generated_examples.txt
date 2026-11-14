@@ -1,0 +1,39 @@
+RNN
+Prompt: what did the
+Generated: what did the horse say when he went to a zoo and told me she was leaving me because i keep pretending to be a transformer... i ' m exhausted. what did the muffler say back? ^ mmmmbfmbm
+Best matching training continuation: P=0.4000, R=0.8000, F1=0.5333, exact=False
+
+Prompt: why did the
+Generated: why did the seaweed.
+Best matching training continuation: P=0.5000, R=0.1250, F1=0.2000, exact=False
+
+Prompt: what do you
+Generated: what do you call a person who farts in private? a private tutor
+Best matching training continuation: P=1.0000, R=1.0000, F1=1.0000, exact=True
+
+LSTM
+Prompt: what did the
+Generated: what did the bee go to the other math? "
+Best matching training continuation: P=0.6250, R=0.3333, F1=0.4348, exact=False
+
+Prompt: why did the
+Generated: why did the chicken cross the road? to get to the moron ' s office... i am not even amateur gay. but i was appalled by the amount of sects and violins!
+Best matching training continuation: P=0.4857, R=0.5312, F1=0.5075, exact=False
+
+Prompt: what do you
+Generated: what do you make a tissue dance? it gets dhaka
+Best matching training continuation: P=0.3750, R=0.2727, F1=0.3158, exact=False
+
+GRU
+Prompt: what did the
+Generated: what did the dino hun hun hun ramsays poultrygeist quick winter boot racquetball boot boot racquetball boot feature youtu poultrygeist racquetball boot racquetball impasta expert boot expert boot boot alpaca winter tennish roller roamin giraffe mistletoe feature feature feature laffy feature youtu matter
+Best matching training continuation: P=0.0250, R=0.0909, F1=0.0392, exact=False
+
+Prompt: why did the
+Generated: why did the dino roverdose be hun dino dino feature orbyte stasis irish plum tips rubber rubber rubber rubber rubber rubber orbyte hopeless tennish ramsays dino poultrygeist poultrygeist dino roverdose dino poultrygeist roamin giraffe spoon scanthesku rqegai6d mm alpaca path opposite goldfish paths
+Best matching training continuation: P=0.0250, R=0.0714, F1=0.0370, exact=False
+
+Prompt: what do you
+Generated: what do you paths cow shell fodder hopeless path drizzle beet roverdose skip mars tennish geomeforest spelling poultrygeist roamin orbyte vegitaryan goldfish paths goldfish shirt poultrygeist gig feature feature feature goldfish goldfish roberto feature youtu feature com baby poultrygeist goldfish plum tips hopeless
+Best matching training continuation: P=0.0250, R=0.1111, F1=0.0408, exact=False
+

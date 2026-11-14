@@ -48,6 +48,35 @@ changes during training. CIFAR-10 uses training-set channel normalization and
 random horizontal flips. Training ran on CPU. All reported models are CNNs;
 ORL uses one grayscale channel.
 
+### Evaluation metrics
+
+We evaluate each model on the held-out test set using accuracy, precision,
+recall, and F1 score. Accuracy is the fraction of all test images classified
+correctly:
+
+`Accuracy = number of correct predictions / total number of test images`
+
+For each class, precision is the fraction of images predicted as that class
+that truly belong to it, and recall is the fraction of images from that class
+that the model correctly identifies. Treating the class being measured as
+positive and all other classes as negative:
+
+`Precision = TP / (TP + FP)`
+
+`Recall = TP / (TP + FN)`
+
+Here, TP is the number of true positives, FP is the number of false positives,
+and FN is the number of false negatives for that class. F1 combines precision
+and recall using their harmonic mean:
+
+`F1 = 2 * Precision * Recall / (Precision + Recall)`
+
+For these multi-class datasets, precision, recall, and F1 are first calculated
+for each class. The **macro average** takes the unweighted mean across classes,
+so every class counts equally. The **weighted average** takes the mean
+weighted by each class's number of test examples. The results table reports
+both averages; accuracy is calculated over all test examples.
+
 ![MNIST CNN training loss](./results/cnn/mnist/plots/training_loss.png)
 
 ![ORL CNN training loss](./results/cnn/orl/plots/training_loss.png)

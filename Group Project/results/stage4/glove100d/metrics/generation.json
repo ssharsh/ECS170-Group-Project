@@ -1,0 +1,140 @@
+{
+  "dataset": "instructor-provided joke generation corpus",
+  "training_examples": 1622,
+  "vocabulary_size": 4694,
+  "seed": 42,
+  "evaluation": "For each three-word prompt, compare generated continuation to all training jokes with that exact token prefix; report the best token-overlap scores, averaged over prompts.",
+  "results": [
+    {
+      "model": "RNN",
+      "epochs": 80,
+      "continuation_precision": 0.3897058823529412,
+      "continuation_recall": 0.30902777777777773,
+      "continuation_f1": 0.3333333333333333,
+      "exact_continuation_matches": 0,
+      "evaluated_prompts": 3
+    },
+    {
+      "model": "LSTM",
+      "epochs": 80,
+      "continuation_precision": 0.565079365079365,
+      "continuation_recall": 0.4444444444444444,
+      "continuation_f1": 0.47563352826510713,
+      "exact_continuation_matches": 0,
+      "evaluated_prompts": 3
+    },
+    {
+      "model": "GRU",
+      "epochs": 80,
+      "continuation_precision": 0.025000000000000005,
+      "continuation_recall": 0.09761072261072261,
+      "continuation_f1": 0.039539400665926754,
+      "exact_continuation_matches": 0,
+      "evaluated_prompts": 3
+    }
+  ],
+  "examples": {
+    "RNN": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the skeleton go to the evidence? for the chicken? a * * decaf * * alon",
+        "matching_training_references": 87,
+        "continuation_precision": 0.29411764705882354,
+        "continuation_recall": 0.3333333333333333,
+        "continuation_f1": 0.3125,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the fall break off........ engage in rudder nonsense.",
+        "matching_training_references": 95,
+        "continuation_precision": 0.5625,
+        "continuation_recall": 0.28125,
+        "continuation_f1": 0.375,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you kill you? you find a long joke? i ' m working on my joke",
+        "matching_training_references": 192,
+        "continuation_precision": 0.3125,
+        "continuation_recall": 0.3125,
+        "continuation_f1": 0.3125,
+        "exact_continuation_match": false
+      }
+    ],
+    "LSTM": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the french butter say when he gets dhaka",
+        "matching_training_references": 87,
+        "continuation_precision": 0.42857142857142855,
+        "continuation_recall": 0.25,
+        "continuation_f1": 0.3157894736842105,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the french call artificial cross the road? to get to the center of attention.",
+        "matching_training_references": 95,
+        "continuation_precision": 0.6,
+        "continuation_recall": 0.75,
+        "continuation_f1": 0.6666666666666665,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you say to the hot dogs?",
+        "matching_training_references": 192,
+        "continuation_precision": 0.6666666666666666,
+        "continuation_recall": 0.3333333333333333,
+        "continuation_f1": 0.4444444444444444,
+        "exact_continuation_match": false
+      }
+    ],
+    "GRU": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the indian bear cow stop eating drive pigs sioux shooting eating shooting mass shooting mass sioux toenails middle eating toenails middle holes mass shooting eating toenails middle mail sioux shooting eating shooting books toenails middle eating toenails mass shooting toenails sioux",
+        "matching_training_references": 87,
+        "continuation_precision": 0.025,
+        "continuation_recall": 0.07692307692307693,
+        "continuation_f1": 0.03773584905660378,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the nordic electrician polar mayor guests shooting model guests shooting pigs sioux mail sioux marine hippie shooting french guests books hippie roller mayor toenails middle saus shooting model shooting saus electrician expert toenails baby shooting pigs career pigs career shooting pigs",
+        "matching_training_references": 95,
+        "continuation_precision": 0.025,
+        "continuation_recall": 0.09090909090909091,
+        "continuation_f1": 0.03921568627450981,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you eye waaaa drive crazy mail shooting eating toenails middle eating toenails middle shooting mass sioux toenails waaaa toenails middle eating toenails sioux 15 shooting saiyans saiyans toenails overpriced gossip shooting toenails crazy toenails middle model chillies middle shooting gossip chillies",
+        "matching_training_references": 192,
+        "continuation_precision": 0.025,
+        "continuation_recall": 0.125,
+        "continuation_f1": 0.04166666666666667,
+        "exact_continuation_match": false
+      }
+    ]
+  },
+  "pretrained_embeddings": {
+    "source": "glove.2024.wikigiga.100d.zip",
+    "dimensions": 100,
+    "trainable": true,
+    "coverage": {
+      "vocabulary_words": 4690,
+      "matched_words": 4493,
+      "coverage": 0.9579957356076759
+    },
+    "cleaning": {
+      "matched_vectors": 30587,
+      "malformed_rows": 3533,
+      "duplicate_tokens": 0
+    }
+  }
+}

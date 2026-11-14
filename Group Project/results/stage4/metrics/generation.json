@@ -1,0 +1,125 @@
+{
+  "dataset": "instructor-provided joke generation corpus",
+  "training_examples": 1622,
+  "vocabulary_size": 4694,
+  "seed": 42,
+  "evaluation": "For each three-word prompt, compare generated continuation to all training jokes with that exact token prefix; report the best token-overlap scores, averaged over prompts.",
+  "results": [
+    {
+      "model": "RNN",
+      "epochs": 80,
+      "continuation_precision": 0.6590909090909091,
+      "continuation_recall": 0.6296296296296297,
+      "continuation_f1": 0.6436487638533674,
+      "exact_continuation_matches": 1,
+      "evaluated_prompts": 3
+    },
+    {
+      "model": "LSTM",
+      "epochs": 80,
+      "continuation_precision": 0.6620370370370371,
+      "continuation_recall": 0.587037037037037,
+      "continuation_f1": 0.6163053297199639,
+      "exact_continuation_matches": 0,
+      "evaluated_prompts": 3
+    },
+    {
+      "model": "GRU",
+      "epochs": 80,
+      "continuation_precision": 0.03333333333333333,
+      "continuation_recall": 0.10846930846930847,
+      "continuation_f1": 0.050843619323086585,
+      "exact_continuation_matches": 0,
+      "evaluated_prompts": 3
+    }
+  ],
+  "examples": {
+    "RNN": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the wall ask mexican butter on? steer clear",
+        "matching_training_references": 87,
+        "continuation_precision": 0.25,
+        "continuation_recall": 0.2222222222222222,
+        "continuation_f1": 0.23529411764705882,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the chicken cross the road half? because she was klaustrophobic!",
+        "matching_training_references": 95,
+        "continuation_precision": 0.7272727272727273,
+        "continuation_recall": 0.6666666666666666,
+        "continuation_f1": 0.6956521739130435,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you cal a bear with extreme mood swings? a bi - polar bear.",
+        "matching_training_references": 192,
+        "continuation_precision": 1.0,
+        "continuation_recall": 1.0,
+        "continuation_f1": 1.0,
+        "exact_continuation_match": true
+      }
+    ],
+    "LSTM": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the green go to the dentist? the koalafications.",
+        "matching_training_references": 87,
+        "continuation_precision": 0.4444444444444444,
+        "continuation_recall": 0.4444444444444444,
+        "continuation_f1": 0.4444444444444444,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the chicken cross the road? to get to the other slide.",
+        "matching_training_references": 95,
+        "continuation_precision": 0.9166666666666666,
+        "continuation_recall": 0.9166666666666666,
+        "continuation_f1": 0.9166666666666666,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you think it a shower right? a broad abroad on a board aboard...",
+        "matching_training_references": 192,
+        "continuation_precision": 0.625,
+        "continuation_recall": 0.4,
+        "continuation_f1": 0.48780487804878053,
+        "exact_continuation_match": false
+      }
+    ],
+    "GRU": [
+      {
+        "prompt": "what did the",
+        "generated": "what did the raisin dino indian front front clerk hamstring office professional loneliest band band follicle loneliest follicle worst germany mumble roundest professional ion pillsbury pillsbury pillsbury magic simpsons pillsbury magic ball petri professional racquetball petri lucifer kicked lid professional ion professional bottom",
+        "matching_training_references": 87,
+        "continuation_precision": 0.025,
+        "continuation_recall": 0.07692307692307693,
+        "continuation_f1": 0.03773584905660378,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "why did the",
+        "generated": "why did the lack wheat shirt nordic pillsbury shirt grain windsor nordic nordic shirt school 60 shirt nordic shirt craziness word loneliest craziness roman craziness major worst ride craziness fedora bucks nordic craziness craziness major sweet slowly shirt premium nordic nordic craziness roman",
+        "matching_training_references": 95,
+        "continuation_precision": 0.025,
+        "continuation_recall": 0.06666666666666667,
+        "continuation_f1": 0.03636363636363636,
+        "exact_continuation_match": false
+      },
+      {
+        "prompt": "what do you",
+        "generated": "what do you get s fitness orbits save stingy farmers save lid sweet clerk professional 15 airport follicle mumble hop professional crew mumble leaving orbits loneliest hop worst mumble racquetball mumble racquetball friendliest such z th house nigeria 20 turned mumble racquetball romeo",
+        "matching_training_references": 192,
+        "continuation_precision": 0.05,
+        "continuation_recall": 0.18181818181818182,
+        "continuation_f1": 0.07843137254901962,
+        "exact_continuation_match": false
+      }
+    ]
+  }
+}
