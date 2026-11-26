@@ -183,3 +183,18 @@ initialization baseline for comparison.
 
 The same procedure was used for the 100d, 200d, and 300d archives, writing
 each experiment to its own `results/stage4/glove<dimension>d/` directory.
+
+## Stage 5: Graph convolutional node classification
+
+The instructor-provided Cora, Citeseer, and Pubmed files are in
+`stage_5_data/stage_5_data/`. Train a standalone two-layer GCN and evaluate
+all three datasets with:
+
+```bash
+/home/ssharsh/.venvs/ecs170/bin/python scripts/train_gcn.py --dataset all
+```
+
+Use `--dataset cora`, `--dataset citeseer`, or `--dataset pubmed` for a
+single run. The script writes model weights, learning curves, and metrics
+under `results/stage5/`. The report template is in
+`REPORT_TEMPLATE_STAGE5.md`.
