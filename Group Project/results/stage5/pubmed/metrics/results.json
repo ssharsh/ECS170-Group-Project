@@ -1,0 +1,40 @@
+{
+  "dataset": "pubmed",
+  "seed": 42,
+  "epochs_run": 84,
+  "nodes": 19717,
+  "features": 500,
+  "classes": 3,
+  "train_nodes": 60,
+  "validation_nodes": 300,
+  "test_nodes": 1000,
+  "hidden_dim": 16,
+  "dropout": 0.5,
+  "learning_rate": 0.01,
+  "weight_decay": 0.0005,
+  "best_validation_accuracy": 0.7833333333333333,
+  "test_metrics": {
+    "accuracy": 0.782,
+    "weighted_precision": 0.7897428049017019,
+    "weighted_recall": 0.782,
+    "weighted_f1": 0.7829411649035556,
+    "macro_precision": 0.7683107161523255,
+    "macro_recall": 0.7956948843427373,
+    "macro_f1": 0.7776764555543197,
+    "per_class_precision": [
+      0.6736401673640168,
+      0.7983870967741935,
+      0.8329048843187661
+    ],
+    "per_class_recall": [
+      0.8563829787234043,
+      0.7754569190600522,
+      0.7552447552447552
+    ],
+    "per_class_f1": [
+      0.7540983606557377,
+      0.7867549668874172,
+      0.7921760391198044
+    ]
+  }
+}

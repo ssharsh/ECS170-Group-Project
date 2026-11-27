@@ -1,0 +1,143 @@
+[
+  {
+    "dataset": "cora",
+    "seed": 42,
+    "epochs_run": 50,
+    "nodes": 2708,
+    "features": 1433,
+    "classes": 7,
+    "train_nodes": 140,
+    "validation_nodes": 300,
+    "test_nodes": 1000,
+    "hidden_dim": 16,
+    "dropout": 0.5,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0005,
+    "best_validation_accuracy": 0.8166666666666667,
+    "test_metrics": {
+      "accuracy": 0.82,
+      "weighted_precision": 0.8317767018082247,
+      "weighted_recall": 0.82,
+      "weighted_f1": 0.8194772634411822,
+      "macro_precision": 0.807273587131737,
+      "macro_recall": 0.8117620995387932,
+      "macro_f1": 0.7998957923907428,
+      "per_class_precision": [
+        0.9125,
+        0.8983050847457628,
+        0.8495575221238938,
+        0.8714285714285714,
+        0.6875,
+        0.6282051282051282,
+        0.8034188034188035
+      ],
+      "per_class_recall": [
+        0.6517857142857143,
+        0.848,
+        0.891640866873065,
+        0.8133333333333334,
+        0.9263157894736842,
+        0.875,
+        0.6762589928057554
+      ],
+      "per_class_f1": [
+        0.7604166666666666,
+        0.8724279835390947,
+        0.8700906344410876,
+        0.8413793103448276,
+        0.7892376681614349,
+        0.7313432835820896,
+        0.734375
+      ]
+    }
+  },
+  {
+    "dataset": "citeseer",
+    "seed": 42,
+    "epochs_run": 97,
+    "nodes": 3312,
+    "features": 3703,
+    "classes": 6,
+    "train_nodes": 120,
+    "validation_nodes": 300,
+    "test_nodes": 1000,
+    "hidden_dim": 16,
+    "dropout": 0.5,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0005,
+    "best_validation_accuracy": 0.4533333333333333,
+    "test_metrics": {
+      "accuracy": 0.67,
+      "weighted_precision": 0.6548032828575607,
+      "weighted_recall": 0.67,
+      "weighted_f1": 0.6289962627153339,
+      "macro_precision": 0.6257559636156413,
+      "macro_recall": 0.49047253417069636,
+      "macro_f1": 0.4898846647820347,
+      "per_class_precision": [
+        0.625,
+        0.7256857855361596,
+        0.551948051948052,
+        0.5714285714285714,
+        0.6804733727810651,
+        0.6
+      ],
+      "per_class_recall": [
+        0.08620689655172414,
+        0.9065420560747663,
+        0.6071428571428571,
+        0.09876543209876543,
+        0.8394160583941606,
+        0.40476190476190477
+      ],
+      "per_class_f1": [
+        0.15151515151515152,
+        0.8060941828254847,
+        0.5782312925170068,
+        0.16842105263157894,
+        0.7516339869281046,
+        0.4834123222748815
+      ]
+    }
+  },
+  {
+    "dataset": "pubmed",
+    "seed": 42,
+    "epochs_run": 84,
+    "nodes": 19717,
+    "features": 500,
+    "classes": 3,
+    "train_nodes": 60,
+    "validation_nodes": 300,
+    "test_nodes": 1000,
+    "hidden_dim": 16,
+    "dropout": 0.5,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0005,
+    "best_validation_accuracy": 0.7833333333333333,
+    "test_metrics": {
+      "accuracy": 0.782,
+      "weighted_precision": 0.7897428049017019,
+      "weighted_recall": 0.782,
+      "weighted_f1": 0.7829411649035556,
+      "macro_precision": 0.7683107161523255,
+      "macro_recall": 0.7956948843427373,
+      "macro_f1": 0.7776764555543197,
+      "per_class_precision": [
+        0.6736401673640168,
+        0.7983870967741935,
+        0.8329048843187661
+      ],
+      "per_class_recall": [
+        0.8563829787234043,
+        0.7754569190600522,
+        0.7552447552447552
+      ],
+      "per_class_f1": [
+        0.7540983606557377,
+        0.7867549668874172,
+        0.7921760391198044
+      ]
+    }
+  }
+]
