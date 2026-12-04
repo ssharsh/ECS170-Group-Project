@@ -194,7 +194,14 @@ all three datasets with:
 /home/ssharsh/.venvs/ecs170/bin/python scripts/train_gcn.py --dataset all
 ```
 
+For ablation_gcn.py, use:
+```bash
+py scripts/ablation_gcn.py --dataset all --data-dir stage_5_data
+```
+
 Use `--dataset cora`, `--dataset citeseer`, or `--dataset pubmed` for a
 single run. The script writes model weights, learning curves, and metrics
 under `results/stage5/`. The report template is in
 `REPORT_TEMPLATE_STAGE5.md`.
+
+
